@@ -70,6 +70,7 @@ Password: deixe vazio
 | POST | /api/veiculos | Cadastra novo veículo |
 | PUT | /api/veiculos/{id} | Atualiza veículo |
 | DELETE | /api/veiculos/{id} | Remove veículo |
+| PATCH | /api/veiculos/{id} | Atualização parcial |
 
 ## Exemplo de JSON para POST
 
