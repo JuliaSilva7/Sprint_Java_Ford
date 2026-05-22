@@ -37,8 +37,14 @@ public class VehicleController {
     }
 
     @PutMapping("/{id}")
+    public Vehicle atualizarCompleto(@PathVariable Long id,
+                                     @RequestBody @Valid VehicleDTO dto) {
+        return service.atualizar(id, dto);
+    }
+
+    @PatchMapping("/{id}")
     public Vehicle atualizar(@PathVariable Long id,
-                             @RequestBody @Valid VehicleDTO dto) {
+                             @RequestBody VehicleDTO dto) {
         return service.atualizar(id, dto);
     }
 
