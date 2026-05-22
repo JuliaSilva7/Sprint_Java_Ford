@@ -1,0 +1,22 @@
+CREATE TABLE veiculos (
+    id BIGINT PRIMARY KEY AUTO_INCREMENT,
+    marca VARCHAR(100) NOT NULL,
+    modelo VARCHAR(100) NOT NULL,
+    versao VARCHAR(100) NOT NULL,
+    ano_modelo INT NOT NULL,
+    preco DOUBLE,
+    motor VARCHAR(150),
+    potencia VARCHAR(100),
+    torque VARCHAR(100),
+    transmissao VARCHAR(150),
+    tracao VARCHAR(100),
+    combustivel VARCHAR(100),
+    aceleracao VARCHAR(100),
+    rodas_pneus VARCHAR(150),
+    farois VARCHAR(150),
+    fonte_url VARCHAR(500),
+    status VARCHAR(100),
+    observacao VARCHAR(500),
+    criado_em TIMESTAMP,
+    atualizado_em TIMESTAMP
+);
